@@ -1,16 +1,12 @@
-## Hi there 👋
-
-<!--
-**bari-ah/bari-ah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Hi, I'm Bari Ahmed 👋
+Electrical Engineering student building toward a future in AI, software, and robotics.
+I work across Python, front-end, and back-end development, and I'm currently deepening my skills in:
+🤖 Robotics
+🔐 Cybersecurity
+🧠 Artificial Intelligence
+💼 Business & Entrepreneurship
+What I'm doing now
+Building AI-driven projects and exploring how AI can solve real business problems. I'm also open to connecting with business partners and potential clients interested in AI-powered solutions.
+Let's connect
+💼 LinkedIn: [Bari Ahmed]
+📧 Email: [ahmedussosaid@gmail.com]
